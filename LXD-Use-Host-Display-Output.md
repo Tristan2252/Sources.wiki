@@ -1,4 +1,4 @@
-This is a guide on how to setup lxd to allow its guest os's to use the hosts display output. This can be very useful for setting up a development environment that allows for launching go graphical applications.
+This is a guide on how to setup lxd to allow its guest os's to use the hosts display output. This can be very useful for setting up a development environment that allows for launching graphical applications.
 
 First thing to do is change the default `uid` ang `gid` maps for the container.
    * we need to tell the host to first allow these maps by editing the `/etc/subuid` and `/etc/subgid` config files to contain our range of mappings. 
